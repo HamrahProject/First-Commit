@@ -65,6 +65,7 @@ src/
 ├── lib/
 ├── assets/
 ├── styles/
+├── types/
 │
 ├── App.tsx
 └── main.tsx
@@ -285,6 +286,48 @@ assets/
 
 ---
 
+
+## ۸. پوشه types/
+
+این پوشه شامل Typeها و Interfaceهایی است که در چند بخش مختلف پروژه استفاده می‌شوند و محدود به یک Feature خاص نیستند.
+
+ساختار پیشنهادی:
+
+```text
+types/
+├── common-types.ts
+├── navigation-types.ts
+├── api-types.ts
+└── index.ts
+```
+
+<div dir='rtl' align='right'>
+
+| کاربرد | فایل |
+|---:|---:|
+| ‏ Typeها و Interfaceهای عمومی و مشترک | common-types.ts |
+| ‏ Typeهای مربوط به مسیریابی و منوی ناوبری | navigation-types.ts |
+| ‏ Typeهای عمومی مربوط به پاسخ API | api.types.ts |
+| ‏ Export کردن Typeهای عمومی | index.ts |
+
+
+</div>
+
+
+
+**نکته مهم:**
+
+<div dir='rtl' align='right'>
+
+- ‏ Typeهایی که فقط مربوط به یک Feature هستند، باید داخل پوشه `types/` همان Feature قرار بگیرند.
+- ‏ Typeهایی که در چند Feature مختلف استفاده می‌شوند یا کاربرد عمومی دارند، باید در پوشه `src/types/` قرار بگیرند.
+
+</div>
+
+هدف این است که از انتقال غیرضروری Typeهای اختصاصی به پوشه عمومی جلوگیری شود.
+
+---
+
 ## خلاصه معماری
 
 | مسئولیت اصلی | بخش |
@@ -296,6 +339,7 @@ assets/
 | کامپوننت‌های عمومی و قابل استفاده مجدد | components/shared |
 | هوک‌های عمومی | hooks |
 | توابع کمکی و تنظیمات | lib |
+| کد Typeها و Interfaceهای مشترک | types |
 | فایل‌های استاتیک | assets |
 | استایل‌های عمومی پروژه | styles |
 
