@@ -1,5 +1,4 @@
 import { useThemeStore } from "./hooks/useThemeStore";
-
 function App() {
   const theme = useThemeStore((s) => s.theme);
 
