@@ -75,15 +75,12 @@ src/
 │   │   ├── header.css
 │   │   ├── main.css
 │   │   └── footer.css
-│   ├── homepage/
-│   │   ├── starter.css
-│   │   ├── contributors.css
-│   │   ├── projects.css
-│   │   └── devlogs.css
-│   ├── projectsPage/
-│   │   └── details/
-│   └── devlogsPage/
-│       └── details/
+│   └── homepage/
+│       ├── starter.css
+│       ├── contributors.css
+│       ├── projects.css
+│       └── devlogs.css
+│  
 ├── types/
 │
 ├── App.tsx
