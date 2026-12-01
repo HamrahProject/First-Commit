@@ -64,7 +64,23 @@ src/
 ├── hooks/
 ├── lib/
 ├── assets/
-├── styles/
+├── Style/
+│   ├── theme.css
+│   ├── globals.css
+│   ├── style.css
+│   ├── layout/
+│   │   ├── header.css
+│   │   ├── main.css
+│   │   └── footer.css
+│   ├── homepage/
+│   │   ├── starter.css
+│   │   ├── contributors.css
+│   │   ├── projects.css
+│   │   └── devlogs.css
+│   ├── projectsPage/
+│   │   └── details/
+│   └── devlogsPage/
+│       └── details/
 ├── types/
 │
 ├── App.tsx
