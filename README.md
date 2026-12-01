@@ -64,7 +64,10 @@ src/
 ├── hooks/
 ├── lib/
 ├── assets/
-├── Style/
+│   ├── images/
+│   └── icons/
+│
+├── styles/
 │   ├── theme.css
 │   ├── globals.css
 │   ├── style.css
