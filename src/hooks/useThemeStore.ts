@@ -11,6 +11,6 @@ export const useThemeStore = create<ThemeState>()(
       toggle: () =>
         set((s) => ({ theme: s.theme === "light" ? "dark" : "light" })),
     }),
-    { name: "premature-optimization-theme" },
+    { name: "first-commit-theme" },
   ),
 );

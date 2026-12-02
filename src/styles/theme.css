@@ -1,4 +1,4 @@
-.app {
+.app[data-theme="light"] {
     --red: #BF092F;
     --dark-red: #790820;
     --dark-blue: #132440;
@@ -40,11 +40,13 @@
     --gradiant-line: linear-gradient(270deg, #3B9797 0%, #BF092F 100%);
 
     --header: #FAEDE0;
+    --header-border: rgba(19, 36, 64, 0.6);
+    --header-link-hover: var(--teal);
     --team-name: #FFB7C6;
-    --moon-toggle: #FFEFE0;
+    --icon-toggle: var(--cream);
 }
 
-.app [data-theme="dark"] {
+.app[data-theme="dark"] {
     --red: #BF092F;
     --dark-red: #790820;
     --dark-blue: #05142E;
@@ -58,8 +60,8 @@
     --light-cream: #FFFEFD;
     --pink: #F75375;
     
-    --text-dark: var(--dark-blue);
-    --text-light: var(--light-blue);
+    --text-light: var(--dark-blue);
+    --text-dark: var(--light-blue);
     
     --muted-dark: rgba(19, 36, 64, 0.6);
     --muted-light: #2A364A;
@@ -72,7 +74,7 @@
     --grid: rgba(241, 246, 249, 0.12);
     --grid-border: rgba(19, 36, 64, 0.5);
 
-    --bg: var(--cream);
+    --bg: var(--dark-blue);
     --bg-card: #1C3256;
     --bg-card-devlog: rgba(90, 179, 227, 0.7);
     --bg-toggle: rgba(222, 236, 244,0.9);
@@ -83,16 +85,18 @@
 
     --bg-introduction: linear-gradient(180deg, rgba(22, 45, 83, 0.9) 0%, rgba(191, 9, 47, 0.9) 152.17%);
     --bg-contact: linear-gradient(180deg, rgba(22, 71, 106, 0.9) 0%, rgba(59, 151, 151, 0.9) 115.17%);
-    ---bg-start-red-button: linear-gradient(90deg, #BF092F 0%, #9E0727 100%);
+    --bg-start-red-button: linear-gradient(90deg, #BF092F 0%, #9E0727 100%);
     
-    -start-title: linear-gradient(270deg, #3B9797 0%, #16476A 50%, #BF092F 100%);
+    --start-title: linear-gradient(270deg, #3B9797 0%, #16476A 50%, #BF092F 100%);
     --command-border: rgba(255, 255, 255, 0.6);
 
     --blue-line: rgba(22, 71, 106, 0.6);
     --gradiant-line: linear-gradient(270deg, #3B9797 0%, #BF092F 100%);
 
-    --header: #FAEDE0;
+    --header: var(--dark-blue);
+    --header-border: var(--light-blue);
+    --header-link-hover: var(--light-teal);
     --team-name: #FFB7C6;
-    --moon-toggle: #FFEFE0;
+    --icon-toggle: var(--dark-blue);
 }
 
