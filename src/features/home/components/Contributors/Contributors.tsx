@@ -3,14 +3,18 @@ import ContactCard from "./ContactCard";
 import ContributorsHeader from "./ContributorsHeader";
 import ContributorList from "./ContributorsList";
 import TeamIntro from "./TeamIntro";
-
-export default function Contributors() {
+import type { ReactElement } from "react";
+export default function Contributors(): ReactElement {
     return (
-        <>
+
+        <section className="contributors-body">
             <ContributorsHeader />
-            <TeamIntro />
+            <div className="contributors-top">
+                <TeamIntro />
             <ContactCard />
+            </div>
+            
             <ContributorList />
-        </>
+        </section>
     )
 }

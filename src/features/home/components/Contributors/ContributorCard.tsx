@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-
+import type { ReactElement } from "react";
 type ContributorCardProps={
     name:string;
     lastName:string;
@@ -12,7 +12,7 @@ export default function ContributorCard({
     lastName,
     image,
     slug
-}:ContributorCardProps){
+}:ContributorCardProps):ReactElement{
     return(
         <Link to={`/contributors/${slug}`} className="contributor-card">
             <img src={image} alt={`${name}${lastName}`} className="contributor-image" />
