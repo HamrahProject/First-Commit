@@ -22,7 +22,6 @@ export default function Header() {
 
   const isMobile = useMediaQuery(MOBILE_QUERY);
   const [menuOpen, setMenuOpen] = useState(false);
-  // Desktop never shows the dropdown, so a stale "open" state is ignored there.
   const showNav = !isMobile || menuOpen;
   const [active, setActive] = useState(() => window.location.hash || "#root");
 
