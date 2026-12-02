@@ -279,3 +279,197 @@ color: var(--dark-blue);
   outline-offset: 6px;
   border-radius: 12px;
 }
+
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .contributors-body {
+    padding: 50px 32px;
+    gap: 40px;
+  }
+
+  .contributors-top {
+    grid-template-columns: 1.3fr 1fr;
+    gap: 24px;
+  }
+
+  .team-intro {
+    padding: 24px;
+  }
+
+  .contact-card {
+    padding: 24px;
+  }
+
+  .contact-buttons {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .contributors-list {
+    gap: 50px;
+  }
+
+  .contributor-card:not(:last-child)::after {
+    width: 50px;
+  }
+
+  .contributor-image {
+    width: 100px;
+    height: 100px;
+  }
+
+  .contributor-card:not(:last-child)::after {
+    top: 50px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .contributors-body {
+    padding: 40px 24px;
+    gap: 32px;
+  }
+
+  .contributors-header {
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .terminal-text {
+    font-size: 16px;
+  }
+
+  .page-title {
+    font-size: 32px;
+  }
+
+  .page-description {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .contributors-top {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .team-intro {
+    min-height: auto;
+    padding: 28px;
+  }
+
+  .team-title,
+  .contact-title {
+    font-size: 22px;
+  }
+
+  .team-description {
+    font-size: 16px;
+    text-align: left;
+  }
+
+  .contact-card {
+    min-height: 200px;
+    padding: 28px;
+    gap: 24px;
+  }
+
+  .contributors-list {
+    display: grid;
+    grid-template-columns: repeat(2, 124px);
+    justify-content: center;
+    gap: 36px 60px;
+  }
+
+  .contributor-card:not(:last-child)::after {
+    display: none;
+  }
+
+  .contributor-image {
+    width: 110px;
+    height: 110px;
+  }
+
+  .contributor-name {
+    font-size: 17px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .contributors-body {
+    padding: 32px 16px;
+    gap: 28px;
+  }
+
+  .contributors-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .page-title {
+    font-size: 28px;
+  }
+
+  .contributors-header-button {
+    font-size: 14px;
+  }
+
+  .team-intro {
+    padding: 22px;
+  }
+
+  .team-title,
+  .contact-title {
+    font-size: 20px;
+  }
+
+  .team-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .contact-card {
+    padding: 22px;
+  }
+
+  .contact-buttons {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  }
+
+  .chat-button,
+  .email-button {
+      align-self: stretch;
+     height: 50px;
+  min-height: 50px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  gap: 18px;
+  font-size: 14px;
+
+
+  }
+
+  .contributors-list {
+    grid-template-columns: repeat(2, minmax(0, 124px));
+    gap: 32px 24px;
+  }
+
+  .contributor-image {
+    width: 90px;
+    height: 90px;
+  }
+
+  .contributor-name {
+    font-size: 15px;
+  }
+}
