@@ -17,8 +17,8 @@ interface SvgIconProps extends IconProps {
 }
 
 export function SvgIcon({
-  width = 20,
-  height = 20,
+  width,
+  height,
   viewBox,
   children,
   variant = "stroke",
