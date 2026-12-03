@@ -1,15 +1,12 @@
 import type { DevlogItem } from "../../types/Devlog";
+import arrowUpRightUrl from "../../../../assets/icons/arrow-up-right.svg";
+import { Link } from "@tanstack/react-router";
 
 type DevlogCardProps = {
   devlog: DevlogItem;
   slideNumber: number;
   slideCount: number;
 };
-
-const arrowUpRightUrl = new URL(
-  "../../../../assets/icons/arrow-up-right.svg",
-  import.meta.url,
-).href;
 
 export default function DevlogCard({
   devlog,
@@ -19,7 +16,6 @@ export default function DevlogCard({
   return (
     <li
       className="devlogs__slide"
-      data-devlog-slide
       role="group"
       aria-roledescription="slide"
       aria-label={`${slideNumber} of ${slideCount}`}
@@ -42,20 +38,20 @@ export default function DevlogCard({
               src={devlog.author.image}
               alt=""
               loading="lazy"
-              decoding="async"
+
             />
             <span>{devlog.author.name}</span>
           </div>
 
-          <button
-            className="devlogs__article-button"
-            type="button"
-            aria-disabled="true"
-            aria-label={`Read this article: ${devlog.title}. Article page is not connected yet.`}
+          <Link
+            className="devlogs__article-link"
+            to="/"
+            onClick={(event) => event.preventDefault()}
+            aria-label={`Read this article: ${devlog.title}.`}
           >
             <span>Read this article</span>
             <img src={arrowUpRightUrl} alt="" aria-hidden="true" />
-          </button>
+          </Link>
         </div>
       </article>
     </li>

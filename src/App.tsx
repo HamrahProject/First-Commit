@@ -7,7 +7,7 @@ function App() {
 
   return (
     <div className="app" data-theme={theme}>
-      <main className="app__main" data-theme={theme}>
+      <main className="app" data-theme={theme}>
         <Devlogs />
       </main>
       <Footer />

@@ -1,8 +1,8 @@
+import { Link } from "@tanstack/react-router";
+import emailIcon from "../../assets/icons/email.svg";
+import githubIcon from "../../assets/icons/github.svg";
 import { useThemeStore } from "../../hooks/useThemeStore";
 import "../../styles/layout/footer.css";
-
-const emailIcon = new URL("../../assets/icons/email.svg", import.meta.url).href;
-const githubIcon = new URL("../../assets/icons/github.svg", import.meta.url).href;
 
 export default function Footer() {
   const theme = useThemeStore((state) => state.theme);
@@ -10,10 +10,14 @@ export default function Footer() {
   return (
     <footer className="site-footer" data-theme={theme}>
       <div className="site-footer__links" aria-label="Contact and social links">
-        <a className="site-footer__item site-footer__email" href="#">
+        <Link
+          className="site-footer__item site-footer__email"
+          to="/"
+          onClick={(event) => event.preventDefault()}
+        >
           <img className="site-footer__icon" src={emailIcon} alt="" />
           <span>email</span>
-        </a>
+        </Link>
 
         <span className="site-footer__separator" aria-hidden="true">
           ·

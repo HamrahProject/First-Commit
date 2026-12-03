@@ -1,7 +1,20 @@
+#root > .app {
+  --site-footer-height: clamp(2.75rem, 4vw, 3.5rem);
+
+  position: relative;
+  box-sizing: border-box;
+  min-height: 100svh;
+  padding-block-end: var(--site-footer-height);
+}
+
 .site-footer {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
   display: flex;
   box-sizing: border-box;
   width: 100%;
+  min-height: var(--site-footer-height);
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
