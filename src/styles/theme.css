@@ -44,7 +44,7 @@
     --moon-toggle: #FFEFE0;
 }
 
-.app [data-theme="dark"] {
+.app[data-theme="dark"] {
     --red: #BF092F;
     --dark-red: #790820;
     --dark-blue: #05142E;
