@@ -9,12 +9,7 @@
   margin-inline: auto;
   padding: clamp(2rem, 4.45vw, 3.55rem)
     clamp(1rem, 4.6vw, 4.125rem);
-  background: var(--bg);
   text-align: left;
-}
-
-.app [data-theme="dark"] .devlogs {
-  background: var(--dark-blue);
 }
 
 .devlogs__heading-row {
@@ -133,6 +128,7 @@
 
   display: flex;
   width: 100%;
+  min-height: clamp(14rem, 16.4vw, 14.75rem);
   height: 100%;
   box-sizing: border-box;
   flex-direction: column;
@@ -319,10 +315,55 @@
   mask: url("../../assets/icons/line-right-arrow.svg") center / contain no-repeat;
 }
 
+@media (max-width: 64rem) {
+  .devlogs {
+    padding-inline: clamp(1rem, 3vw, 2rem);
+  }
+
+  .devlogs__heading-row {
+    gap: 0.75rem;
+  }
+
+  .devlogs__card-content {
+    padding: clamp(0.75rem, 1.5vw, 1.125rem);
+  }
+
+  .devlogs__card-title {
+    font-size: clamp(0.9rem, 1.5vw, 1.125rem);
+  }
+
+  .devlogs__card-excerpt {
+    font-size: clamp(0.68rem, 1vw, 0.75rem);
+  }
+
+  .devlogs__card-footer {
+    gap: 0.5rem;
+    padding-inline: 0.75rem;
+  }
+}
+
 @media (max-width: 42.5rem) {
   .devlogs {
     padding: 2rem 1rem;
     --carousel-gap: 0.67rem;
+  }
+
+  .devlogs__heading-row {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .devlogs__heading-copy {
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+
+  .devlogs__controls {
+    margin-inline-start: auto;
+  }
+
+  .devlogs__slide {
+    flex-basis: 100%;
   }
 
   .devlogs__card-content {
@@ -384,4 +425,11 @@
   .devlogs__see-all:hover {
     transform: none;
   }
+}
+.devlogs {
+  background: var(--bg);
+}
+
+.app [data-theme="dark"] .devlogs {
+  background: var(--dark-blue);
 }
