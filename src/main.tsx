@@ -5,6 +5,6 @@ import '@fontsource-variable/lilex';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <BrowserRouter><App /></BrowserRouter>
   </StrictMode>,
 )
