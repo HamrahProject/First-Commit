@@ -46,8 +46,8 @@
     background 180ms ease;
 }
 .home-projects .see-all-button:hover {
-  background: var(--tag-red);
-  box-shadow: 0 4px 12px var(--grid-border);
+  text-decoration: underline;
+  text-underline-offset: 5px;
   transform: translateX(3px);
 }
 .home-projects .see-all-button:active {
@@ -314,8 +314,9 @@
   position: absolute;
   top: 0;
   left: 0;
-  width: 1440px;
+  width: 300%;
   height: 900px;
+  transform: scale(0.3333333333);
   border: 0;
   transform-origin: top left;
   pointer-events: none;
