@@ -7,10 +7,10 @@ import type { ReactElement } from "react";
 export default function ContributorList():ReactElement{
     return(
         <div className="contributors-list">
-        <ContributorCard name="Yasaman" lastName="Nasiri" image={YasamanNasiri} slug="yasaman-nasiri" />
-        <ContributorCard name="Mahsa" lastName="Mousavinia" image={MahsaMousavinia} slug="mahsa-mousavinia" />
-        <ContributorCard name="Elina" lastName="Hozhabri" image={ElinaHozhabri} slug="elina-hozhabri" />
-        <ContributorCard name="Sara" lastName="Moradkhani" image={SaraMoradkhani} slug="sara-moradkhani" />
+        <ContributorCard name="Yasaman" lastName="Nasiri" image={YasamanNasiri}  />
+        <ContributorCard name="Mahsa" lastName="Mousavinia" image={MahsaMousavinia}  />
+        <ContributorCard name="Elina" lastName="Hozhabri" image={ElinaHozhabri}  />
+        <ContributorCard name="Sara" lastName="Moradkhani" image={SaraMoradkhani}  />
         </div>
     )
 

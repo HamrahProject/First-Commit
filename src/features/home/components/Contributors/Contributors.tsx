@@ -11,9 +11,8 @@ export default function Contributors(): ReactElement {
             <ContributorsHeader />
             <div className="contributors-top">
                 <TeamIntro />
-            <ContactCard />
+                <ContactCard />
             </div>
-            
             <ContributorList />
         </section>
     )
