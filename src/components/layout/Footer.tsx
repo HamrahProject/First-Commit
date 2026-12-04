@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import emailIcon from "../../assets/icons/email.svg";
+import emailIcon from "../../assets/icons/email-white.svg";
 import githubIcon from "../../assets/icons/github.svg";
 import { useThemeStore } from "../../hooks/useThemeStore";
 import "../../styles/layout/footer.css";
