@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import "../../styles/layout/header.css";
 import { Logo } from "../../assets/icons/shared/Logo";
-import { MoonIcon } from "../../assets/icons/header/MoonIcon";
-import { SunIcon } from "../../assets/icons/header/SunIcon";
-import { MenuIcon, CloseIcon } from "../../assets/icons/header/NavIcon";
+import { MoonIcon } from "../../assets/icons/layout/header/MoonIcon";
+import { SunIcon } from "../../assets/icons/layout/header/SunIcon";
+import { MenuIcon, CloseIcon } from "../../assets/icons/layout/header/NavIcon";
 import { useThemeStore } from "../../hooks/useThemeStore";
 import { useMediaQuery } from "../../hooks/useMediaQuery";
 
