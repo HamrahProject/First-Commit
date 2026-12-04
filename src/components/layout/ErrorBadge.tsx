@@ -1,5 +1,5 @@
 import { type ReactElement } from "react";
-import ErrorIcon from "../../../../assets/icons/ErrorBadge.svg"
+import ErrorIcon from  "../../assets/icons/ErrorIcon.svg";
 export default function ErrorBadge():ReactElement{
     return(
         <div className="error-badge">

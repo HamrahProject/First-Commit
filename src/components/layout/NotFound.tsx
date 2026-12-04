@@ -1,5 +1,4 @@
 import ErrorActions from "./ErrorActions";
-import ErrorAction from "./ErrorActions";
 import ErrorBadge from "./ErrorBadge";
 import ErrorContent from "./ErrorContent";
 import TerminalWindow from "./TerminalWindow";
