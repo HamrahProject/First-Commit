@@ -1,4 +1,5 @@
 @import url("./theme.css");
+@import url("./homepage/contributors.css");
 
 :root {
   max-width: 100%;
