@@ -28,6 +28,7 @@
     --bg-toggle: rgba(19, 36, 64, 0.9);
     --bg-button-light-blue: #DEECF4;
     --starter-blue-button-border: rgb(22, 71, 106, 0.4);
+    --bg-error: #FFE8ED;
 
     --bg-introduction: linear-gradient(180deg, rgba(22, 45, 83, 0.9) 0%, rgba(191, 9, 47, 0.9) 152.17%);
     --bg-contact: linear-gradient(180deg, rgba(22, 71, 106, 0.9) 0%, rgba(59, 151, 151, 0.9) 115.17%);
@@ -42,6 +43,7 @@
     --header: #FAEDE0;
     --team-name: #FFB7C6;
     --moon-toggle: #FFEFE0;
+    
 }
 
 .app [data-theme="dark"] {

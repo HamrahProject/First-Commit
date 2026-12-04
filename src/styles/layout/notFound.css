@@ -1,9 +1,15 @@
+.app{
+  margin: 0;
+  background-color: var(--bg);
+
+}
+
 .error-badge{
 display: inline-flex;
 align-items: center;
 padding: 8px 20px;
 gap: 12px;
-background: #FFE8ED;
+background:var(--bg-error);
 border: 1px solid var(--red);
 border-radius: 50px;
 
@@ -27,6 +33,7 @@ color: var(--dark-red);
 display: flex;
 flex-direction: column;
 gap: 16px;   
+
 }
 .error-title{
 margin: 0;
@@ -100,7 +107,7 @@ background: var(--bg-card);  /* سفید در تم روشن، آبی تیره د
 .not-found{
  box-sizing: border-box;      /* padding داخل عرض حساب شود */
   flex: 1;                     /* #root ستونی (flex) است؛ این بخش فضای بین هدر و فوتر را پر می‌کند */
-  min-height: 520px;           /* در صفحه‌ی کوتاه هم جمع نشود */
+  min-height: 100vh;           /* در صفحه‌ی کوتاه هم جمع نشود */
   display: grid;               /* چیدمان دو ستونه */
   grid-template-columns: 1fr 1fr;  /* دو ستون هم‌عرض: متن و ترمینال */
   align-items: center;         /* هر دو ستون وسط‌چین عمودی */
@@ -109,7 +116,8 @@ background: var(--bg-card);  /* سفید در تم روشن، آبی تیره د
       background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),      /* خطوط افقی: ۱ پیکسل رنگ، بقیه شفاف */
     linear-gradient(90deg, var(--grid) 1px, transparent 1px); /* خطوط عمودی (۹۰ درجه) */
-  background-size: 60px 60px;  /* هر خانه ۶۰×۶۰ پیکسل، گرادیان تکرار می‌شود */
+ 
+    background-size: 60px 60px;  /* هر خانه ۶۰×۶۰ پیکسل، گرادیان تکرار می‌شود */
 }
 .not-found-text{
  display: flex;               /* badge، متن و دکمه‌ها را مرتب می‌کند */
