@@ -1,4 +1,4 @@
-import { usePrefersReducedMotion } from "../../../hooks/starter/usePreferReduceMotion";
+import { usePrefersReducedMotion } from "../../../hooks/starter/usePrefersReduceMotion";
 import { useTypewriter } from "../../../hooks/starter/useTypeWriter";
 
 interface TerminalTypingPromptProps {
