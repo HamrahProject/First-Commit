@@ -6,7 +6,7 @@ import { TerminalWindow } from "./Terminal/TerminalWindow";
 
 export default function Starter() {
   return (
-    <section id="root" className="grid" aria-labelledby="starter-title">
+    <section id="home" className="grid" aria-labelledby="starter-title">
       <div className="starter__copy">
         <p className="starter__badge">
           <BranchIcon aria-hidden="true" />
