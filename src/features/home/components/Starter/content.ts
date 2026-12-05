@@ -10,3 +10,9 @@ export const terminalLines: TerminalLine[] = [
   { kind: "muted", text: "[main (root-commit) f00d001] hello, world" },
   { kind: "output", text: `${CONTRIBUTORS_COUNT} contributors, ∞ ideas` },
 ];
+
+export const typingCommands: string[] = [
+  "git checkout -b feature/next-chapter",
+  "git add creativity/ motivation/ hardwork/",
+  'git commit -m "keep building, keep growing"',
+];

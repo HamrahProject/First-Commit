@@ -1,12 +1,12 @@
 import "../../../../styles/homepage/starter/starter.css";
 import { BranchIcon } from "../../../../assets/icons/pages/homepage/BranchIcon";
 import { ButtonLink } from "../../../../assets/icons/pages/homepage/ButtonLink";
-import { CONTRIBUTORS_COUNT, terminalLines } from "./content";
-import { TerminalWindow } from "./TerminalWindow";
+import { CONTRIBUTORS_COUNT, terminalLines, typingCommands } from "./content";
+import { TerminalWindow } from "./Terminal/TerminalWindow";
 
 export default function Starter() {
   return (
-    <section id="root" className="starter" aria-labelledby="starter-title">
+    <section id="root" className="grid" aria-labelledby="starter-title">
       <div className="starter__copy">
         <p className="starter__badge">
           <BranchIcon aria-hidden="true" />
@@ -31,7 +31,7 @@ export default function Starter() {
         </div>
       </div>
 
-      <TerminalWindow title=">_ ~/first-commit" lines={terminalLines} />
+      <TerminalWindow title=">_ ~/first-commit" lines={terminalLines} typingCommands={typingCommands} />
     </section>
   );
 }
