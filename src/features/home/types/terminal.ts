@@ -1,3 +1,3 @@
 export type TerminalLine =
-  | { kind: "command"; text: string; string?: string }
+  | { kind: "command"; text: string; quote?: string }
   | { kind: "output" | "muted"; text: string };

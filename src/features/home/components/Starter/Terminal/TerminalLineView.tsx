@@ -12,8 +12,8 @@ export function TerminalLineView({ line }: TerminalLineViewProps) {
       )}
       <span>
         {line.text}
-        {line.kind === "command" && line.string && (
-          <> <span className="terminal__string">{line.string}</span></>
+        {line.kind === "command" && line.quote && (
+          <> <span className="terminal__string">{line.quote}</span></>
         )}
       </span>
     </span>

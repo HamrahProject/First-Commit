@@ -6,7 +6,7 @@ export const terminalLines: TerminalLine[] = [
   { kind: "command", text: "git init first-commit" },
   { kind: "output", text: "Initialized empty dream in ./future/.git" },
   { kind: "command", text: "git add design/ code/ ideas/" },
-  { kind: "command", text: "git commit -m", string: '"hello, world"' },
+  { kind: "command", text: "git commit -m", quote: '"hello, world"' },
   { kind: "muted", text: "[main (root-commit) f00d001] hello, world" },
   { kind: "output", text: `${CONTRIBUTORS_COUNT} contributors, ∞ ideas` },
 ];
